@@ -1,4 +1,4 @@
-<p>#Larry Plotter</p>
-<p>Esta serie de libros cuentan la historia de un hacker de los que hay
-pocos.</p>
-<p><strong>Carolina Ferra</strong></p>
+#Larry Plotter
+Esta serie de libros cuentan la historia de un hacker de los que hay
+pocos.
+**Carolina Ferra**, Git Lover
